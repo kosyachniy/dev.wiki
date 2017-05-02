@@ -1,6 +1,6 @@
 [Python](https://github.com/kosyachniy/dev/wiki/Python)
 
-[Java Script](https://github.com/kosyachniy/dev/wiki/JavaScript)
+[JavaScript](https://github.com/kosyachniy/dev/wiki/JavaScript)
 
 [NodeJS](https://github.com/kosyachniy/dev/wiki/NodeJS)
 
