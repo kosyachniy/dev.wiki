@@ -1,1 +1,1 @@
-Welcome to the dev wiki!
+[Python](https://github.com/kosyachniy/dev/wiki/Python)
