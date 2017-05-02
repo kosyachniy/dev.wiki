@@ -7,3 +7,5 @@
 [C++](https://github.com/kosyachniy/dev/wiki/C)
 
 [PHP](https://github.com/kosyachniy/dev/wiki/PHP)
+
+[Pascal](https://github.com/kosyachniy/dev/wiki/Pascal)
