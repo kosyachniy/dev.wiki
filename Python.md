@@ -1,8 +1,8 @@
-#Sort
-##TimSort
+## Sort
+### TimSort
 
-##DB
-###MongoDB
+## DB
+### MongoDB
 
-##GUI
-###PyQT
+## GUI
+### PyQT
